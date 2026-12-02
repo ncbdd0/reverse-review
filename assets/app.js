@@ -257,13 +257,13 @@ function stemHTML(q, {masked=false, quiz=false} = {}){
   let h = '';
   if (q.type === 'blank'){
     if (quiz){
-      h = '<span class="stem">' + q.parts.map(p => {
+      h = '<span class="stem">' + (q.parts || []).map(p => {
         if (typeof p === 'string') return esc(p);
         return `<input class="blank-in" data-bi="${p.a}" size="${Math.max(6, p.a.length+4)}" autocomplete="off">`;
       }).join('') + '</span>';
     } else {
       // 答案不嵌入题干：一律显示下划线占位
-      h = '<span class="stem">' + q.parts.map(p => typeof p === 'string' ? esc(p) : `<span class="blank-cover">＿＿＿</span>`).join('') + '</span>';
+      h = '<span class="stem">' + (q.parts || []).map(p => typeof p === 'string' ? esc(p) : `<span class="blank-cover">＿＿＿</span>`).join('') + '</span>';
     }
   } else {
     h = `<div class="stem">${esc(q.stem)}</div>`;
