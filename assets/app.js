@@ -269,6 +269,7 @@ function stemHTML(q, {masked=false, quiz=false} = {}){
     h = `<div class="stem">${esc(q.stem)}</div>`;
     if (q.code) h += `<div class="codeblock">${esc(q.code)}</div>`;
     if (q.table) h += `<div class="tableblock">${esc(q.table)}</div>`;
+    if (q.figure) h += `<div class="figure">${q.figure}</div>`;
   }
   return h;
 }

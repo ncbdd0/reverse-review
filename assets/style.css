@@ -278,6 +278,23 @@ input,textarea,select{font-family:inherit;font-size:inherit;color:inherit}
 .docx-content td,.docx-content th{padding:8px 12px;box-shadow:inset 0 0 0 1px rgba(184,188,194,.5)}
 .docx-content ul,.docx-content ol{padding-left:24px;margin:10px 0}
 
+/* 题目HTML图 */
+.figure{margin:14px 0;overflow-x:auto;padding-bottom:4px}
+.fig-tbl{border-collapse:collapse;width:auto;max-width:100%;font-size:12.5px;background:var(--color-base)}
+.fig-tbl th,.fig-tbl td{border:1px solid rgba(184,188,194,.85);padding:6px 12px;text-align:left;white-space:nowrap}
+.fig-tbl th{font-weight:600;color:var(--text-ink);background:rgba(184,188,194,.20)}
+.fig-tbl td.mono{font-family:"SF Mono",Menlo,Consolas,monospace}
+.fig-mem{border-collapse:collapse;font-family:"SF Mono",Menlo,Consolas,monospace;font-size:12.5px;margin:8px 0}
+.fig-mem td{border:1.5px solid rgba(184,188,194,.85);padding:8px 14px;text-align:center}
+.fig-mem td.lbl{font-family:var(--font-sans);font-size:11px;color:var(--text-sub);border:none;padding:4px 8px 0}
+.fig-row{display:flex;gap:8px;align-items:stretch;flex-wrap:wrap;margin:8px 0}
+.fig-cell{border:1.5px solid rgba(184,188,194,.85);border-radius:8px;padding:8px 12px;font-family:"SF Mono",Menlo,Consolas,monospace;font-size:12.5px;text-align:center;line-height:1.55;min-width:64px}
+.fig-cell.hd{background:rgba(184,188,194,.20);font-weight:600}
+.fig-cell .sub{display:block;font-family:var(--font-sans);font-size:11px;color:var(--text-sub);margin-top:3px;line-height:1.5}
+.fig-arrow{align-self:center;color:var(--text-sub);font-size:18px;padding:0 2px}
+.fig-cap{font-size:11.5px;color:var(--text-sub);margin-top:6px;letter-spacing:.02em}
+.fig-duo{display:flex;gap:24px;flex-wrap:wrap;align-items:flex-start}
+
 /* toast */
 .toast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);background:var(--color-base);color:var(--text-ink);
   padding:12px 24px;border-radius:var(--radius-pills);font-size:var(--text-body);z-index:200;box-shadow:var(--sh-raised);animation:fadeUp .2s}
