@@ -1011,6 +1011,10 @@ function renderHome(root){
           <div style="font-weight:600;font-size:16px">实验</div>
           <div style="color:var(--text-sub);font-size:12px;margin-top:4px">七个实验 · ${S.bundle.questions.filter(q=>q.group==='sy').length} 题（知识点+预测题）</div>
         </div>
+        <div style="box-shadow:var(--sh-recessed-sm);border-radius:var(--radius-inputs);padding:16px 20px">
+          <div style="font-weight:600;font-size:16px">原创预测</div>
+          <div style="color:var(--text-sub);font-size:12px;margin-top:4px">${S.bundle.questions.filter(q=>q.group==='oc').length} 题 · 导入导出表大题（原创地址）+计算小题</div>
+        </div>
       </div>
     </div>
     <div class="card">
